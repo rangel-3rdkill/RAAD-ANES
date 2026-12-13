@@ -1,0 +1,6 @@
+# RAAD ANES v0.1 — review prototype
+Clinical validation required. Not a dosing protocol or sole basis for clinical decisions. No identifiable patient information belongs in this public repository. No analytics or AI; numeric/selected fields saved on device only if opted in. Raw text cleared after extraction. Clear patient data after use. Device storage may be evicted. Avoid identifiers and follow institutional privacy rules.
+
+Install: Settings > Pages > Deploy from a branch > main / (root) > Save. Open the published HTTPS URL in Safari > Share > Add to Home Screen > Open as Web App. Launch the installed app while online, confirm cache installed, then test using fictional data with airplane mode and lock/unlock. Verify offline operation and restoration of saved fields before relying on it.
+
+Scope: adult arithmetic, structured preop extraction, broad review flags, reference medication table, clinician-verified bolus arithmetic, selected OR checklists. No AI, automatic clinical clearance, pediatric-specific dosing or live Google Sheets synchronization. Discrepant medication entries disabled as presets. Age and comorbidity flags prompt review rather than automatic dose changes. Clinical validation and actual iPhone testing remain outstanding.
